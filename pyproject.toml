@@ -1,0 +1,17 @@
+[project]
+name = "voice-coach-rl"
+version = "0.1.0"
+description = "Synthetic RL environment for real-time voice coach interactivity."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+tinker = ["tinker-cookbook"]
+
+[project.scripts]
+voice-coach-rl = "voice_coach_rl.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
